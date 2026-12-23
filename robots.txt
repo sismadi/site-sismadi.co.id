@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
 
-Disallow: /private/
-Disallow: /config/
-
-Sitemap: https://sismadi.co.id/sitemap.xml
+Sitemap: https://web.donat.id/sitemap.xml
